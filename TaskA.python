@@ -1,0 +1,18 @@
+total = 0
+count = 0
+
+while True:
+    user_input = input("Enter a number (or 'end' to stop): ")
+    
+    if user_input.lower() == "end":
+        break
+    
+    try:
+        num = float(user_input)
+        total += num
+        count += 1
+    except ValueError:
+        print("Invalid input, please enter a number.")
+
+print("Sum of all numbers:", total)
+print("Number of values entered:", count)
